@@ -15,6 +15,7 @@ case "$profile" in lite|full) ;; *) echo "Perfil inválido: $profile" >&2; exit 
 
 mkdir -p "$dest"
 while read -r tag path; do
+  path="${path%$''}"
   case "$tag" in ''|\#*) continue ;; esac
   [ "$tag" = "F" ] && [ "$profile" = "lite" ] && continue
   src="$root/project-template/$path"; out="$dest/$path"
@@ -37,5 +38,5 @@ touch "$dest/.gitignore"
 while IFS= read -r line || [ -n "$line" ]; do
   [ -z "$line" ] && continue
   grep -qxF -- "$line" "$dest/.gitignore" || printf '%s\n' "$line" >> "$dest/.gitignore"
-done < "$root/project-template/.gitignore.snippet"
+done < <(tr -d "" < "$root/project-template/.gitignore.snippet")
 echo "Proyecto inicializado en $dest (perfil $profile). Requiere jq para el hook."

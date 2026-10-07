@@ -1,1 +1,4 @@
 *.sh text eol=lf
+*.txt text eol=lf
+*.snippet text eol=lf
+*.json text eol=lf
