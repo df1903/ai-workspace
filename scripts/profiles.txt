@@ -1,0 +1,24 @@
+# Archivos de project-template/ por perfil. L = lite (y full), F = solo full.
+L AGENTS.md
+L CLAUDE.md
+L .claude/settings.json
+L .claude/hooks/protect-secrets.sh
+L .claude/skills/close-session/SKILL.md
+L .claude/skills/close-session/references/handoff-template.md
+L .context/stack.md
+L .context/constraints.md
+L .context/conventions.md
+L .context/project/decisions.md
+L .context/state/current.md
+L .context/handoffs/.gitkeep
+F .mcp.json.example
+F .claude/skills/new-feature-spec/SKILL.md
+F .claude/skills/new-feature-spec/references/sdd-templates.md
+F .claude/agents/code-reviewer.md
+F .claude/rules/.gitkeep
+F .context/architecture.md
+F .context/rules.md
+F .context/project/requirements.md
+F .context/project/roadmap.md
+F .context/project/risks.md
+F .context/state/known-issues.md
